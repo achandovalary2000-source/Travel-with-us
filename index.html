@@ -1,0 +1,325 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Nyumbani Safaris</title>
+
+<style>
+body {
+  margin: 0;
+  font-family: 'Segoe UI', sans-serif;
+  background: #06140c;
+  color: white;
+}
+
+/* NAV */
+nav {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  background: rgba(0,0,0,0.6);
+  backdrop-filter: blur(10px);
+  display: flex;
+  justify-content: center;
+  padding: 15px;
+  z-index: 1000;
+}
+
+nav a {
+  color: white;
+  margin: 0 15px;
+  text-decoration: none;
+  font-weight: 600;
+}
+
+nav a:hover {
+  color: #d4af37;
+}
+
+/* HERO */
+.hero {
+  height: 95vh;
+  background: url('https://images.unsplash.com/photo-1500530855697-b586d89ba3ee?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  text-align: center;
+  position: relative;
+}
+
+.hero::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(to bottom, rgba(0,0,0,0.3), rgba(0,0,0,0.85));
+}
+
+.hero-content {
+  position: relative;
+  max-width: 850px;
+  padding: 20px;
+}
+
+.hero h1 {
+  font-size: 60px;
+  color: #fff;
+  margin-bottom: 10px;
+}
+
+.hero p {
+  font-size: 18px;
+  line-height: 1.7;
+  opacity: 0.95;
+}
+
+/* BUTTON */
+.btn {
+  background: #d4af37;
+  color: black;
+  padding: 14px 26px;
+  border-radius: 30px;
+  font-weight: bold;
+  border: none;
+  cursor: pointer;
+  margin-top: 15px;
+  text-decoration: none;
+}
+
+/* SECTIONS */
+.section {
+  padding: 80px 20px;
+  text-align: center;
+}
+
+h2 {
+  color: #d4af37;
+  font-size: 32px;
+}
+
+/* GRID */
+.grid {
+  display: flex;
+  gap: 20px;
+  overflow-x: auto;
+  padding: 10px;
+}
+
+.grid::-webkit-scrollbar {
+  display: none;
+}
+
+.card {
+  min-width: 320px;
+  border-radius: 15px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.4);
+}
+
+.card img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+.card-title {
+  position: absolute;
+  bottom: 0;
+  width: 100%;
+  padding: 10px;
+  background: rgba(0,0,0,0.6);
+}
+
+/* BOOKING */
+.booking {
+  max-width: 600px;
+  margin: auto;
+  background: rgba(255,255,255,0.06);
+  padding: 25px;
+  border-radius: 15px;
+  backdrop-filter: blur(10px);
+}
+
+input, select {
+  width: 100%;
+  padding: 12px;
+  margin: 10px 0;
+  border-radius: 10px;
+  border: none;
+}
+
+.btn-submit {
+  background: #d4af37;
+  color: black;
+  padding: 12px;
+  width: 100%;
+  border: none;
+  border-radius: 10px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+.success {
+  margin-top: 10px;
+  color: lightgreen;
+}
+
+/* CONTACT BOX */
+.contact {
+  margin-top: 20px;
+  font-size: 16px;
+  line-height: 1.8;
+  background: rgba(255,255,255,0.05);
+  padding: 15px;
+  border-radius: 10px;
+}
+
+/* MAP */
+.map-box {
+  border-radius: 15px;
+  overflow: hidden;
+}
+
+/* FOOTER */
+footer {
+  background: black;
+  text-align: center;
+  padding: 25px;
+  margin-top: 40px;
+}
+</style>
+
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+  <a href="#">Home</a>
+  <a href="#wildlife">Wildlife</a>
+  <a href="#booking">Book</a>
+  <a href="#map">Map</a>
+</nav>
+
+<!-- HERO -->
+<div class="hero">
+  <div class="hero-content">
+    <h1>Nyumbani Safaris</h1>
+
+    <p>
+      Welcome to Nyumbani Safaris, your gateway to unforgettable Kenyan adventures.
+      We specialize in carefully curated safari experiences across Maasai Mara, Amboseli,
+      Tsavo, and the beautiful coastal beaches of Diani.  
+      <br><br>
+      Our mission is to give you a safe, comfortable, and luxurious journey into nature —
+      where wildlife, landscapes, and culture come together to create memories that last a lifetime.
+      Whether you are seeking a thrilling game drive, a romantic getaway, or a family holiday,
+      Nyumbani Safaris is your trusted travel partner in Kenya.
+    </p>
+
+    <a class="btn" href="#booking">Book Now</a>
+  </div>
+</div>
+
+<!-- WILDLIFE -->
+<div class="section" id="wildlife">
+  <h2>Safari Experiences</h2>
+
+  <div class="grid">
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1546182990-dffeafbe841d">
+      <div class="card-title">Big Five Safari</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1501785888041-af3ef285b470">
+      <div class="card-title">Mountain Views</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500534314209-a25ddb2bd429">
+      <div class="card-title">Beautiful forest views</div>
+    </div>
+
+    <div class="card">
+      <img src="https://images.unsplash.com/photo-1500530855697-b586d89ba3ee">
+      <div class="card-title">Unforgettable roadtrips</div>
+    </div>
+  </div>
+</div>
+
+<!-- BOOKING -->
+<div class="section" id="booking">
+  <h2>Book Your Safari</h2>
+
+  <div class="booking">
+    <input type="text" id="name" placeholder="Full Name">
+    <input type="tel" id="phone" placeholder="Phone Number">
+
+    <select id="package">
+      <option value="">Select Package</option>
+      <option>Maasai Mara Safari</option>
+      <option>Diani Beach Holiday</option>
+      <option>Amboseli Tour</option>
+      <option>Luxury Safari Combo</option>
+    </select>
+
+    <input type="date" id="date">
+    <input type="number" id="people" placeholder="Number of People">
+
+    <button class="btn-submit" onclick="bookNow()">Confirm Booking</button>
+
+    <div class="success" id="msg"></div>
+
+    <!-- CONTACT -->
+    <div class="contact">
+      📞 WhatsApp: 0712347890 <br>
+      📧 Email: nyumbanisafaris5000@gmail.com
+    </div>
+  </div>
+</div>
+
+<!-- MAP -->
+<div class="section" id="map">
+  <h2>Safari Destination Map</h2>
+
+  <div class="map-box">
+    <iframe
+      src="https://www.google.com/maps?q=Maasai%20Mara%20National%20Reserve&output=embed"
+      width="100%"
+      height="420"
+      style="border:0;"
+      loading="lazy"
+      allowfullscreen>
+    </iframe>
+  </div>
+</div>
+
+<!-- FOOTER -->
+<footer>
+  <p>© 2026 Nyumbani Safaris | Explore Kenya in Luxury</p>
+</footer>
+
+<script>
+function bookNow() {
+  let name = document.getElementById("name").value;
+  let phone = document.getElementById("phone").value;
+  let pack = document.getElementById("package").value;
+  let date = document.getElementById("date").value;
+  let people = document.getElementById("people").value;
+
+  if (!name || !phone || !pack || !date || !people) {
+    document.getElementById("msg").style.color = "orange";
+    document.getElementById("msg").innerText = "Please fill all fields.";
+    return;
+  }
+
+  document.getElementById("msg").style.color = "lightgreen";
+  document.getElementById("msg").innerText =
+    "Booking received! We will contact you via WhatsApp or Email shortly.";
+}
+</script>
+
+</body>
+</html>
